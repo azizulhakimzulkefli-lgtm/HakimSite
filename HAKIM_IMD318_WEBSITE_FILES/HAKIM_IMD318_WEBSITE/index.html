@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Hakim">
+    <meta name="description" content="Hakim's personal portfolio website.">
+
+    <title>Home | Hakim Personal Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="icon1.jpg">
+</head>
+
+<body class="home-page" data-page="HOME">
+
+    <!-- CINEMATIC INTRO - HOME ONLY -->
+    <div class="intro-screen" id="intro-screen">
+        <div class="intro-background"></div>
+
+        <div class="intro-content">
+            <div class="intro-line"></div>
+
+            <p class="intro-small-text">
+                WELCOME TO MY PERSONAL WEBSITE
+            </p>
+
+            <h1 class="intro-logo">
+                HAKIM<span>.</span>
+            </h1>
+
+            <p class="intro-description" id="intro-page-name">
+                MY JOURNEY
+            </p>
+
+            <div class="intro-loader">
+                <div class="intro-loader-progress"></div>
+            </div>
+
+            <button class="intro-enter" id="intro-enter">
+                ENTER WEBSITE <span>→</span>
+            </button>
+
+            <p class="intro-footer">
+                PERSONAL WEBSITE | IMD318
+            </p>
+        </div>
+
+        <div class="intro-circle circle-one"></div>
+        <div class="intro-circle circle-two"></div>
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                HAKIM<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="additional.html">Additional</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- SIMPLE ONE-SCREEN HOMEPAGE -->
+    <main class="home-one-screen">
+
+        <section class="home-hero">
+
+            <!-- LEFT CONTENT -->
+            <div class="home-hero-content">
+
+                <p class="home-label">
+                    WELCOME TO MY PERSONAL PORTFOLIO
+                </p>
+
+                <h1>
+                    Hello, I'm
+                    <span>Hakim.</span>
+                </h1>
+
+                <h2>
+                    Information Management Student
+                </h2>
+
+                <p class="home-description">
+                    Welcome to my personal portfolio. This website
+                    showcases my background, education, working
+                    experience, skills and personal journey.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="biodata.html" class="btn btn-primary">
+                        Discover More
+                    </a>
+
+                    <a href="experience.html" class="btn btn-outline">
+                        My Experience
+                    </a>
+                </div>
+
+                <!-- DIGITAL CLOCK -->
+                <div class="home-clock">
+                    <p>CURRENT DATE & TIME</p>
+                    <h3 id="digitalClock">Loading clock...</h3>
+                </div>
+
+                <p class="home-class">
+                    IMD318 | JSI1105E | UiTM JOHOR
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT PORTRAIT -->
+            <div class="home-hero-image">
+
+                <div class="home-image-frame">
+
+                    <img src="images/photo1.jpg"
+                         alt="Portrait of Hakim"
+                         class="home-profile-photo">
+
+                    <div class="home-image-caption">
+                        <p>HAKIM</p>
+                        <span>MY PERSONAL PORTFOLIO</span>
+                    </div>
+
+                </div>
+
+                <div class="home-decoration"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

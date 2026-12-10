@@ -1,0 +1,1 @@
+Add your own image files here. The homepage expects a profile photo named profile.jpg.
